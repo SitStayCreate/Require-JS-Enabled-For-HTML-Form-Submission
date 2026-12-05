@@ -1,0 +1,1 @@
+# Require-JS-Enabled-For-HTML-Form-Submission
